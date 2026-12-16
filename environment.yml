@@ -20,23 +20,25 @@ dependencies:
   - jupyterhub-base==5.5.5
   - jupyterlab==4.6.7
   - jupyter-archive==3.4.0
-  - jupyter_server==2.20.0
+  - jupyter_server==2.21.2
   - jupyterlab-git==0.54.0
   - jupyterlab_rise==0.43.1
   - jupytext==1.19.3
-  - notebook==7.6.3
+  - notebook==7.6.6
   - python==3.13.*
   - pip==26.2.1
   - regex==2026.5.9
   - sqlite==3.53.2
 
   # vscode
-  - code-server==4.124.2
+  - code-server==4.150.0
   - brotli-python>=1.2.1  # CVE-2026-111497
   - jupyter-vscode-proxy==0.7
   - jupyter-server-proxy==4.5.0
 
   # data science
+  - altair==6.4.0
+  - bokeh==3.10.2
   - datascience==0.18.1
   - matplotlib-base==3.11.2
   - numpy==2.4.6
@@ -44,6 +46,7 @@ dependencies:
   - openpyxl==3.1.5
   - pandas==3.0.3
   - plotly==6.8.0
+  - plotnine==0.15.9
   - pyarrow==25.0.0
   - mkl<2026.2  # conda-forge/intel_repack-feedstock#145
   - pytorch==2.12.0
@@ -79,7 +82,7 @@ dependencies:
     - pipdeptree==3.1.0
 
     - jupysql==0.11.1
-    - nbconvert[webpdf]==7.17.1
+    - nbconvert[webpdf]==7.18.0
     - otter-grader==7.0.0
 
     # nbgitpuller pre-release
